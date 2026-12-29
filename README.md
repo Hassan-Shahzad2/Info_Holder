@@ -39,4 +39,4 @@ flowchart LR
 4. Create a Pinecone index called `university-admission-rag` and a Supabase table called `chat_history`.
 5. Run the loading part once, then set `WEBHOOK_URL` in `index.html` to your webhook and open the page.
 
-The workflow is a cleaned copy: credentials, folder links and IDs have been removed. The university named in the demo is fictional.
+The workflow is a cleaned copy: credentials, folder links and IDs have been removed.
